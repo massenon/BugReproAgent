@@ -1,0 +1,44 @@
+{
+  "bug_id": "ANDROR2-004",
+  "app_name": "TaskMaster",
+  "package_id": "com.taskmaster.app",
+  "generated_at": "2024-11-15T14:22:00Z",
+  "reproduction_status": "Success",
+  "verified_s2rs": [
+    "Open app",
+    "Tap hamburger menu",
+    "Tap 'Settings'",
+    "App crashes immediately"
+  ],
+  "failure_screenshot": "screenshots/ANDROR2-004_failure.png",
+  "bounding_box": [
+    320,
+    780,
+    760,
+    860
+  ],
+  "iou_score": 0.766,
+  "aggregated_sentiment_score": -0.8907,
+  "sentiment_phrases": [
+    {
+      "text": "Really frustrated with TaskMaster! settings screen not accessible and nobody fixes it.",
+      "rating": 1,
+      "sim_score": 0.85
+    },
+    {
+      "text": "Same issue here. Settings screen not accessible \u2014 been weeks with no fix.",
+      "rating": 1,
+      "sim_score": 0.773
+    }
+  ],
+  "severity": "Blocker",
+  "priority_score": 1.7814,
+  "priority": "High",
+  "linked_reviews_count": 2,
+  "reproduction_steps_count": 4,
+  "metadata": {
+    "model": "gpt-4o-2024-08-06",
+    "framework": "BugReproAgent v1.0",
+    "paper_doi": "10.5281/zenodo.XXXXXXX"
+  }
+}

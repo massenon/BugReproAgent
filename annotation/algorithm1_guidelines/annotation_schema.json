@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "task": "Algorithm 1 Review Linking Annotation",
+  "labels": {
+    "Relevant": {
+      "code": 2,
+      "description": "Review directly describes the bug"
+    },
+    "Partially Relevant": {
+      "code": 1,
+      "description": "Same feature, different failure type"
+    },
+    "Irrelevant": {
+      "code": 0,
+      "description": "Unrelated feature or content"
+    }
+  },
+  "agreement_metric": "Weighted Cohen's kappa (quadratic weights)",
+  "weight_matrix": {
+    "Relevant-Relevant": 1.0,
+    "Partially Relevant-Partially Relevant": 1.0,
+    "Irrelevant-Irrelevant": 1.0,
+    "Relevant-Partially Relevant": 0.5,
+    "Partially Relevant-Irrelevant": 0.5,
+    "Relevant-Irrelevant": 0.0
+  },
+  "minimum_acceptable_kappa": 0.7,
+  "achieved_kappa": 0.76,
+  "total_pairs_annotated": 100,
+  "annotators": 2,
+  "adjudication": "Third-party consensus session for disagreements"
+}

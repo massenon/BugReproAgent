@@ -1,0 +1,45 @@
+{
+  "bug_id": "ANDROR2-012",
+  "app_name": "ChatApp",
+  "package_id": "com.chatapp.app",
+  "generated_at": "2024-11-15T14:22:00Z",
+  "reproduction_status": "Success",
+  "verified_s2rs": [
+    "Open app",
+    "Tap camera icon",
+    "Select image from gallery",
+    "Tap 'Upload' button",
+    "Progress bar freezes indefinitely"
+  ],
+  "failure_screenshot": "screenshots/ANDROR2-012_failure.png",
+  "bounding_box": [
+    320,
+    780,
+    760,
+    860
+  ],
+  "iou_score": 0.774,
+  "aggregated_sentiment_score": -0.8721,
+  "sentiment_phrases": [
+    {
+      "text": "Really frustrated with ChatApp! image upload freezes on progress bar and nobody fixes it.",
+      "rating": 1,
+      "sim_score": 0.74
+    },
+    {
+      "text": "Same issue here. Image upload freezes on progress bar \u2014 been weeks with no fix.",
+      "rating": 1,
+      "sim_score": 0.727
+    }
+  ],
+  "severity": "Major",
+  "priority_score": 0.8721,
+  "priority": "Low",
+  "linked_reviews_count": 2,
+  "reproduction_steps_count": 5,
+  "metadata": {
+    "model": "gpt-4o-2024-08-06",
+    "framework": "BugReproAgent v1.0",
+    "paper_doi": "10.5281/zenodo.XXXXXXX"
+  }
+}

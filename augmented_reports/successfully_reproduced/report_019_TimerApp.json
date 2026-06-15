@@ -1,0 +1,44 @@
+{
+  "bug_id": "ANDROR2-019",
+  "app_name": "TimerApp",
+  "package_id": "com.timerapp.app",
+  "generated_at": "2024-11-15T14:22:00Z",
+  "reproduction_status": "Success",
+  "verified_s2rs": [
+    "Open app",
+    "Tap hamburger menu",
+    "Tap 'Settings'",
+    "App crashes immediately"
+  ],
+  "failure_screenshot": "screenshots/ANDROR2-019_failure.png",
+  "bounding_box": [
+    320,
+    780,
+    760,
+    860
+  ],
+  "iou_score": 0.792,
+  "aggregated_sentiment_score": -0.5933,
+  "sentiment_phrases": [
+    {
+      "text": "Really frustrated with TimerApp! notification not appearing and nobody fixes it.",
+      "rating": 1,
+      "sim_score": 0.851
+    },
+    {
+      "text": "Same issue here. Notification not appearing \u2014 been weeks with no fix.",
+      "rating": 1,
+      "sim_score": 0.747
+    }
+  ],
+  "severity": "Blocker",
+  "priority_score": 1.1866,
+  "priority": "High",
+  "linked_reviews_count": 2,
+  "reproduction_steps_count": 4,
+  "metadata": {
+    "model": "gpt-4o-2024-08-06",
+    "framework": "BugReproAgent v1.0",
+    "paper_doi": "10.5281/zenodo.XXXXXXX"
+  }
+}

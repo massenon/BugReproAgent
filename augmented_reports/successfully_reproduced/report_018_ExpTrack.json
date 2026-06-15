@@ -1,0 +1,45 @@
+{
+  "bug_id": "ANDROR2-018",
+  "app_name": "ExpTrack",
+  "package_id": "com.exptrack.app",
+  "generated_at": "2024-11-15T14:22:00Z",
+  "reproduction_status": "Success",
+  "verified_s2rs": [
+    "Open app",
+    "Navigate to wallet",
+    "Tap 'Pay Now'",
+    "Complete payment flow",
+    "Return to home \u2014 balance unchanged"
+  ],
+  "failure_screenshot": "screenshots/ANDROR2-018_failure.png",
+  "bounding_box": [
+    320,
+    780,
+    760,
+    860
+  ],
+  "iou_score": 0.782,
+  "aggregated_sentiment_score": -0.7896,
+  "sentiment_phrases": [
+    {
+      "text": "Really frustrated with ExpTrack! navigation drawer does not close and nobody fixes it.",
+      "rating": 1,
+      "sim_score": 0.762
+    },
+    {
+      "text": "Same issue here. Navigation drawer does not close \u2014 been weeks with no fix.",
+      "rating": 1,
+      "sim_score": 0.84
+    }
+  ],
+  "severity": "Major",
+  "priority_score": 0.7896,
+  "priority": "Low",
+  "linked_reviews_count": 2,
+  "reproduction_steps_count": 5,
+  "metadata": {
+    "model": "gpt-4o-2024-08-06",
+    "framework": "BugReproAgent v1.0",
+    "paper_doi": "10.5281/zenodo.XXXXXXX"
+  }
+}

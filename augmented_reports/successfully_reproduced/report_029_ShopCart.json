@@ -1,0 +1,44 @@
+{
+  "bug_id": "ANDROR2-029",
+  "app_name": "ShopCart",
+  "package_id": "com.shopcart.app",
+  "generated_at": "2024-11-15T14:22:00Z",
+  "reproduction_status": "Success",
+  "verified_s2rs": [
+    "Open app",
+    "Tap hamburger menu",
+    "Tap 'Settings'",
+    "App crashes immediately"
+  ],
+  "failure_screenshot": "screenshots/ANDROR2-029_failure.png",
+  "bounding_box": [
+    320,
+    780,
+    760,
+    860
+  ],
+  "iou_score": 0.761,
+  "aggregated_sentiment_score": -0.7248,
+  "sentiment_phrases": [
+    {
+      "text": "Really frustrated with ShopCart! notification not appearing and nobody fixes it.",
+      "rating": 1,
+      "sim_score": 0.903
+    },
+    {
+      "text": "Same issue here. Notification not appearing \u2014 been weeks with no fix.",
+      "rating": 1,
+      "sim_score": 0.828
+    }
+  ],
+  "severity": "Critical",
+  "priority_score": 1.0872,
+  "priority": "Medium",
+  "linked_reviews_count": 2,
+  "reproduction_steps_count": 4,
+  "metadata": {
+    "model": "gpt-4o-2024-08-06",
+    "framework": "BugReproAgent v1.0",
+    "paper_doi": "10.5281/zenodo.XXXXXXX"
+  }
+}

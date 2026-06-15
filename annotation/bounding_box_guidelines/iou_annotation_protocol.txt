@@ -1,0 +1,66 @@
+BOUNDING BOX ANNOTATION PROTOCOL — Visual Failure Localization (RQ3)
+=====================================================================
+Paper: BugReproAgent — EMSE 2025
+Tool: LabelImg v1.8.6
+
+PURPOSE
+Ground-truth bounding boxes are required to compute IoU (Intersection
+over Union) for the visual failure localization evaluation (Section 6.3.2).
+These guidelines define how annotators drew bounding boxes on 35 terminal
+failure screenshots for non-crashing bugs.
+
+TARGET: 35 non-crashing bugs (UI + functional) from the 56 successfully
+        reproduced ANDROR2 bugs.
+
+TOOL SETUP
+1. Install: pip install labelImg
+2. Launch:  labelImg
+3. Open directory: screenshots/
+4. Format: PascalVOC XML
+5. Save annotations as: <bug_id>_bbox.xml
+
+ANNOTATION RULES
+
+Rule 1 — Minimal Enclosing Rectangle:
+  Draw the SMALLEST rectangular bounding box that fully encloses the
+  primary UI element implicated in the failure condition, as described
+  in the bug report and confirmed by linked user reviews.
+
+Rule 2 — Error Message Overlays:
+  For error messages in modal dialogs or toast notifications:
+  → Annotate the FULL dialog/toast box, not just the text label.
+
+Rule 3 — Disabled or Non-Responsive Elements:
+  For buttons/elements that should be interactive but are not:
+  → Annotate the element's VISIBLE boundary as rendered on screen,
+    not the tap target area.
+
+Rule 4 — Absent Expected Elements:
+  For failures evidenced by ABSENCE of an expected element:
+  → Annotate the EXPECTED LOCATION with a placeholder bounding box
+    of dimensions 200 × 60 pixels, centred on where the element
+    should appear based on the app's typical layout.
+
+Rule 5 — Multiple Failure Indicators:
+  If the failure is evidenced by multiple UI elements simultaneously:
+  → Annotate ONLY the primary/most diagnostic element.
+  → Record the secondary element in the annotation notes field.
+
+QUALITY CONTROL
+  - 20% of annotations (7 of 35) were independently re-annotated
+    by a second annotator.
+  - Inter-rater IoU on the re-annotated subset: mean = 0.78,
+    confirming consistent bounding box placement.
+  - Disagreements: none exceeded IoU < 0.50 on the re-annotated subset.
+
+OUTPUT FORMAT
+Each annotation file (XML) contains:
+  <object>
+    <name>failure_element</name>
+    <bndbox>
+      <xmin>[x1]</xmin>
+      <ymin>[y1]</ymin>
+      <xmax>[x2]</xmax>
+      <ymax>[y2]</ymax>
+    </bndbox>
+  </object>

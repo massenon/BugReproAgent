@@ -1,0 +1,46 @@
+PARTICIPANT CONSENT FORM — BugReproAgent Developer Study
+============================================================
+
+Title: Evaluation of Automated Bug Report Formats by Professional Developers
+Principal Investigators: [REDACTED for blind review]
+Institution: [REDACTED for blind review]
+IRB Protocol: [REDACTED for blind review]
+
+PURPOSE
+This study investigates how professional Android developers assess the
+utility of different types of bug reports, including AI-generated augmented
+reports, for debugging and maintenance tasks.
+
+WHAT YOU WILL DO
+You will review bug reports for Android application defects and rate them
+on clarity, completeness, actionability, and overall utility using a 5-point
+Likert scale. The study will take approximately 25–35 minutes.
+
+RISKS AND BENEFITS
+There are no known risks associated with participation. Results will
+contribute to research on improving software maintenance tools.
+
+CONFIDENTIALITY
+All responses are anonymous. No personally identifiable information will
+be collected or published. Prolific participant IDs are pseudonymized
+before analysis. Raw data is stored on encrypted institutional servers.
+
+VOLUNTARY PARTICIPATION
+Participation is entirely voluntary. You may withdraw at any time without
+penalty or loss of compensation.
+
+COMPENSATION
+You will receive GBP 6.50 upon completion via Prolific.
+
+CONTACT
+For questions about this study, contact [REDACTED for blind review].
+
+─────────────────────────────────────────────────────────────────
+By clicking "I Agree" and proceeding to the study, you confirm that:
+  ✓ You have read and understood this consent form.
+  ✓ You meet the eligibility criteria stated in the screening questions.
+  ✓ You agree to participate voluntarily.
+  ✓ You are 18 years of age or older.
+─────────────────────────────────────────────────────────────────
+[ ] I AGREE — proceed to the study
+[ ] I DO NOT AGREE — exit

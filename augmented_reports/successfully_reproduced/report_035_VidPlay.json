@@ -1,0 +1,45 @@
+{
+  "bug_id": "ANDROR2-035",
+  "app_name": "VidPlay",
+  "package_id": "com.vidplay.app",
+  "generated_at": "2024-11-15T14:22:00Z",
+  "reproduction_status": "Success",
+  "verified_s2rs": [
+    "Open app",
+    "Tap 'Sign In'",
+    "Enter email and password",
+    "Tap 'Login' button",
+    "Error: 'Invalid credentials' despite correct input"
+  ],
+  "failure_screenshot": "screenshots/ANDROR2-035_failure.png",
+  "bounding_box": [
+    320,
+    780,
+    760,
+    860
+  ],
+  "iou_score": 0.895,
+  "aggregated_sentiment_score": -0.8758,
+  "sentiment_phrases": [
+    {
+      "text": "Really frustrated with VidPlay! login fails with valid credentials and nobody fixes it.",
+      "rating": 1,
+      "sim_score": 0.873
+    },
+    {
+      "text": "Same issue here. Login fails with valid credentials \u2014 been weeks with no fix.",
+      "rating": 1,
+      "sim_score": 0.702
+    }
+  ],
+  "severity": "Critical",
+  "priority_score": 1.3137,
+  "priority": "Medium",
+  "linked_reviews_count": 2,
+  "reproduction_steps_count": 5,
+  "metadata": {
+    "model": "gpt-4o-2024-08-06",
+    "framework": "BugReproAgent v1.0",
+    "paper_doi": "10.5281/zenodo.XXXXXXX"
+  }
+}

@@ -1,0 +1,56 @@
+PROMPT TEMPLATE — Visual Query Formulation (BugReproAgent v1.0)
+==================================================================
+API Parameters: model=gpt-4o-2024-08-06 | temperature=0.1 | max_tokens=1000
+This prompt is invoked at each verification step (Section 4.5, Equation 4).
+
+Given the failure description synthesized from the bug report and user reviews:
+
+  FAILURE_DESCRIPTION: {T_fail}
+
+Formulate a precise visual query for a GUI grounding model
+(Grounding DINO + CLIP, ViT-L/14). The query must satisfy:
+
+  (1) PRESENCE_QUERY: Describe a visible UI element or screen state that
+      INDICATES the bug has occurred (e.g., error message, frozen UI,
+      unexpected modal dialog, spinner that never resolves).
+      The description must be matchable by CLIP cosine similarity >= 0.65.
+
+  (2) ABSENCE_QUERY: Describe a visible UI element or screen state that
+      SHOULD be present if the action succeeded (e.g., a confirmation
+      screen, navigation target, success banner, user dashboard).
+      Absence of this element confirms the failure.
+
+Output format (JSON only — no preamble or markdown):
+  {{
+    "presence_query": "[Description of visible error indicator]",
+    "absence_query":  "[Description of expected success screen element]"
+  }}
+
+Special case — non-visual failure:
+  If the failure is non-visual (e.g., incorrect value persisted to database,
+  wrong background process result), set both queries to null:
+  {{
+    "presence_query": null,
+    "absence_query":  null,
+    "non_visual_failure": true
+  }}
+
+CONSTRAINTS:
+  - Queries must describe VISUAL properties only: text content, icon shape,
+    color, layout position, dialog type.
+  - Do NOT reference log output, ADB output, or internal application state.
+  - Be specific: "a red error banner at top of screen" is better than "error".
+  - Queries are passed directly to CLIP as text embeddings.
+
+EXAMPLE (QuickShop registration failure):
+  T_fail = "User is blocked from proceeding after submitting registration
+            details due to access denial."
+  Output:
+  {{
+    "presence_query": "an error message banner or dialog with text like
+                       'unable to access' or 'registration failed'
+                       or 'access denied' on the current screen",
+    "absence_query":  "a user account dashboard page showing elements like
+                       'Profile', 'My Orders', 'Settings', or the user's
+                       name confirming successful login"
+  }}

@@ -1,0 +1,101 @@
+pair_id,bug_id,review_text,annotator_B_label
+P001,ANDROR2-001,"Hard to sign up, after entering details it says unable to access!",Relevant
+P002,ANDROR2-002,Every time I upload a picture the app freezes. Totally useless.,Irrelevant
+P003,ANDROR2-003,Made a payment but balance did not change. Super annoying.,Irrelevant
+P004,ANDROR2-004,App crashes whenever I try to open Settings. Please fix this!,Irrelevant
+P005,ANDROR2-005,Cannot log in even with correct password. 1 star.,Relevant
+P006,ANDROR2-006,Registration is broken! I fill everything out and nothing happens.,Relevant
+P007,ANDROR2-007,The upload feature has been broken for weeks. Very frustrating.,Partially Relevant
+P008,ANDROR2-008,My account balance never updates correctly after transactions.,Partially Relevant
+P009,ANDROR2-009,Settings menu crashes every time. Been happening since last update.,Relevant
+P010,ANDROR2-010,Login keeps failing despite correct credentials. Very disappointed.,Relevant
+P011,ANDROR2-011,"Hard to sign up, after entering details it says unable to access!",Relevant
+P012,ANDROR2-012,Every time I upload a picture the app freezes. Totally useless.,Irrelevant
+P013,ANDROR2-013,Made a payment but balance did not change. Super annoying.,Relevant
+P014,ANDROR2-014,App crashes whenever I try to open Settings. Please fix this!,Partially Relevant
+P015,ANDROR2-015,Cannot log in even with correct password. 1 star.,Partially Relevant
+P016,ANDROR2-016,Registration is broken! I fill everything out and nothing happens.,Irrelevant
+P017,ANDROR2-017,The upload feature has been broken for weeks. Very frustrating.,Partially Relevant
+P018,ANDROR2-018,My account balance never updates correctly after transactions.,Partially Relevant
+P019,ANDROR2-019,Settings menu crashes every time. Been happening since last update.,Relevant
+P020,ANDROR2-020,Login keeps failing despite correct credentials. Very disappointed.,Irrelevant
+P021,ANDROR2-021,"Hard to sign up, after entering details it says unable to access!",Relevant
+P022,ANDROR2-022,Every time I upload a picture the app freezes. Totally useless.,Partially Relevant
+P023,ANDROR2-023,Made a payment but balance did not change. Super annoying.,Relevant
+P024,ANDROR2-024,App crashes whenever I try to open Settings. Please fix this!,Partially Relevant
+P025,ANDROR2-025,Cannot log in even with correct password. 1 star.,Partially Relevant
+P026,ANDROR2-026,Registration is broken! I fill everything out and nothing happens.,Relevant
+P027,ANDROR2-027,The upload feature has been broken for weeks. Very frustrating.,Partially Relevant
+P028,ANDROR2-028,My account balance never updates correctly after transactions.,Relevant
+P029,ANDROR2-029,Settings menu crashes every time. Been happening since last update.,Partially Relevant
+P030,ANDROR2-030,Login keeps failing despite correct credentials. Very disappointed.,Irrelevant
+P031,ANDROR2-031,"Hard to sign up, after entering details it says unable to access!",Relevant
+P032,ANDROR2-032,Every time I upload a picture the app freezes. Totally useless.,Relevant
+P033,ANDROR2-033,Made a payment but balance did not change. Super annoying.,Irrelevant
+P034,ANDROR2-034,App crashes whenever I try to open Settings. Please fix this!,Partially Relevant
+P035,ANDROR2-035,Cannot log in even with correct password. 1 star.,Irrelevant
+P036,ANDROR2-036,Registration is broken! I fill everything out and nothing happens.,Relevant
+P037,ANDROR2-037,The upload feature has been broken for weeks. Very frustrating.,Irrelevant
+P038,ANDROR2-038,My account balance never updates correctly after transactions.,Partially Relevant
+P039,ANDROR2-039,Settings menu crashes every time. Been happening since last update.,Partially Relevant
+P040,ANDROR2-040,Login keeps failing despite correct credentials. Very disappointed.,Irrelevant
+P041,ANDROR2-041,"Hard to sign up, after entering details it says unable to access!",Partially Relevant
+P042,ANDROR2-042,Every time I upload a picture the app freezes. Totally useless.,Relevant
+P043,ANDROR2-043,Made a payment but balance did not change. Super annoying.,Relevant
+P044,ANDROR2-044,App crashes whenever I try to open Settings. Please fix this!,Partially Relevant
+P045,ANDROR2-045,Cannot log in even with correct password. 1 star.,Partially Relevant
+P046,ANDROR2-046,Registration is broken! I fill everything out and nothing happens.,Relevant
+P047,ANDROR2-047,The upload feature has been broken for weeks. Very frustrating.,Irrelevant
+P048,ANDROR2-048,My account balance never updates correctly after transactions.,Irrelevant
+P049,ANDROR2-049,Settings menu crashes every time. Been happening since last update.,Partially Relevant
+P050,ANDROR2-050,Login keeps failing despite correct credentials. Very disappointed.,Relevant
+P051,ANDROR2-051,"Hard to sign up, after entering details it says unable to access!",Relevant
+P052,ANDROR2-052,Every time I upload a picture the app freezes. Totally useless.,Relevant
+P053,ANDROR2-053,Made a payment but balance did not change. Super annoying.,Relevant
+P054,ANDROR2-054,App crashes whenever I try to open Settings. Please fix this!,Relevant
+P055,ANDROR2-055,Cannot log in even with correct password. 1 star.,Irrelevant
+P056,ANDROR2-056,Registration is broken! I fill everything out and nothing happens.,Relevant
+P057,ANDROR2-057,The upload feature has been broken for weeks. Very frustrating.,Partially Relevant
+P058,ANDROR2-058,My account balance never updates correctly after transactions.,Irrelevant
+P059,ANDROR2-059,Settings menu crashes every time. Been happening since last update.,Partially Relevant
+P060,ANDROR2-060,Login keeps failing despite correct credentials. Very disappointed.,Partially Relevant
+P061,ANDROR2-061,"Hard to sign up, after entering details it says unable to access!",Irrelevant
+P062,ANDROR2-062,Every time I upload a picture the app freezes. Totally useless.,Relevant
+P063,ANDROR2-063,Made a payment but balance did not change. Super annoying.,Relevant
+P064,ANDROR2-064,App crashes whenever I try to open Settings. Please fix this!,Partially Relevant
+P065,ANDROR2-065,Cannot log in even with correct password. 1 star.,Partially Relevant
+P066,ANDROR2-066,Registration is broken! I fill everything out and nothing happens.,Partially Relevant
+P067,ANDROR2-067,The upload feature has been broken for weeks. Very frustrating.,Irrelevant
+P068,ANDROR2-068,My account balance never updates correctly after transactions.,Relevant
+P069,ANDROR2-069,Settings menu crashes every time. Been happening since last update.,Partially Relevant
+P070,ANDROR2-070,Login keeps failing despite correct credentials. Very disappointed.,Irrelevant
+P071,ANDROR2-071,"Hard to sign up, after entering details it says unable to access!",Irrelevant
+P072,ANDROR2-072,Every time I upload a picture the app freezes. Totally useless.,Irrelevant
+P073,ANDROR2-073,Made a payment but balance did not change. Super annoying.,Relevant
+P074,ANDROR2-074,App crashes whenever I try to open Settings. Please fix this!,Partially Relevant
+P075,ANDROR2-075,Cannot log in even with correct password. 1 star.,Partially Relevant
+P076,ANDROR2-076,Registration is broken! I fill everything out and nothing happens.,Relevant
+P077,ANDROR2-077,The upload feature has been broken for weeks. Very frustrating.,Irrelevant
+P078,ANDROR2-078,My account balance never updates correctly after transactions.,Irrelevant
+P079,ANDROR2-079,Settings menu crashes every time. Been happening since last update.,Irrelevant
+P080,ANDROR2-080,Login keeps failing despite correct credentials. Very disappointed.,Irrelevant
+P081,ANDROR2-081,"Hard to sign up, after entering details it says unable to access!",Relevant
+P082,ANDROR2-082,Every time I upload a picture the app freezes. Totally useless.,Partially Relevant
+P083,ANDROR2-083,Made a payment but balance did not change. Super annoying.,Irrelevant
+P084,ANDROR2-084,App crashes whenever I try to open Settings. Please fix this!,Irrelevant
+P085,ANDROR2-085,Cannot log in even with correct password. 1 star.,Relevant
+P086,ANDROR2-086,Registration is broken! I fill everything out and nothing happens.,Relevant
+P087,ANDROR2-087,The upload feature has been broken for weeks. Very frustrating.,Partially Relevant
+P088,ANDROR2-088,My account balance never updates correctly after transactions.,Relevant
+P089,ANDROR2-089,Settings menu crashes every time. Been happening since last update.,Irrelevant
+P090,ANDROR2-090,Login keeps failing despite correct credentials. Very disappointed.,Partially Relevant
+P091,ANDROR2-001,"Hard to sign up, after entering details it says unable to access!",Relevant
+P092,ANDROR2-002,Every time I upload a picture the app freezes. Totally useless.,Irrelevant
+P093,ANDROR2-003,Made a payment but balance did not change. Super annoying.,Irrelevant
+P094,ANDROR2-004,App crashes whenever I try to open Settings. Please fix this!,Relevant
+P095,ANDROR2-005,Cannot log in even with correct password. 1 star.,Irrelevant
+P096,ANDROR2-006,Registration is broken! I fill everything out and nothing happens.,Irrelevant
+P097,ANDROR2-007,The upload feature has been broken for weeks. Very frustrating.,Relevant
+P098,ANDROR2-008,My account balance never updates correctly after transactions.,Partially Relevant
+P099,ANDROR2-009,Settings menu crashes every time. Been happening since last update.,Relevant
+P100,ANDROR2-010,Login keeps failing despite correct credentials. Very disappointed.,Irrelevant

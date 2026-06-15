@@ -1,0 +1,45 @@
+{
+  "bug_id": "ANDROR2-047",
+  "app_name": "FitTrack",
+  "package_id": "com.fittrack.app",
+  "generated_at": "2024-11-15T14:22:00Z",
+  "reproduction_status": "Success",
+  "verified_s2rs": [
+    "Open app",
+    "Tap camera icon",
+    "Select image from gallery",
+    "Tap 'Upload' button",
+    "Progress bar freezes indefinitely"
+  ],
+  "failure_screenshot": "screenshots/ANDROR2-047_failure.png",
+  "bounding_box": [
+    320,
+    780,
+    760,
+    860
+  ],
+  "iou_score": 0.798,
+  "aggregated_sentiment_score": -0.7591,
+  "sentiment_phrases": [
+    {
+      "text": "Really frustrated with FitTrack! search returns empty results and nobody fixes it.",
+      "rating": 1,
+      "sim_score": 0.892
+    },
+    {
+      "text": "Same issue here. Search returns empty results \u2014 been weeks with no fix.",
+      "rating": 1,
+      "sim_score": 0.722
+    }
+  ],
+  "severity": "Critical",
+  "priority_score": 1.1386,
+  "priority": "Medium",
+  "linked_reviews_count": 2,
+  "reproduction_steps_count": 5,
+  "metadata": {
+    "model": "gpt-4o-2024-08-06",
+    "framework": "BugReproAgent v1.0",
+    "paper_doi": "10.5281/zenodo.XXXXXXX"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "model_version": "gpt-4o-2024-08-06",
+  "temperature": 0.1,
+  "max_tokens": 1000,
+  "top_p": 0.95,
+  "api_call_date_range": "2024-11-01 to 2024-11-30",
+  "timeout_per_step_s": 30,
+  "history_window_H": 8,
+  "k_max": 30,
+  "total_calls_90_bugs": 378,
+  "mean_calls_per_bug": 4.2,
+  "estimated_cost_per_bug_USD": 0.43,
+  "_note": "Cost estimate based on GPT-4o pricing November 2024"
+}

@@ -1,0 +1,45 @@
+{
+  "bug_id": "ANDROR2-046",
+  "app_name": "WeatherNow",
+  "package_id": "com.weathernow.app",
+  "generated_at": "2024-11-15T14:22:00Z",
+  "reproduction_status": "Success",
+  "verified_s2rs": [
+    "Open app",
+    "Tap 'Account' tab",
+    "Tap 'CREATE AN ACCOUNT' button",
+    "Enter valid credentials",
+    "Tap 'CREATE AN ACCOUNT' (Failure occurs)"
+  ],
+  "failure_screenshot": "screenshots/ANDROR2-046_failure.png",
+  "bounding_box": [
+    320,
+    780,
+    760,
+    860
+  ],
+  "iou_score": 0.875,
+  "aggregated_sentiment_score": -0.6448,
+  "sentiment_phrases": [
+    {
+      "text": "Really frustrated with WeatherNow! app crashes when opening gallery and nobody fixes it.",
+      "rating": 1,
+      "sim_score": 0.917
+    },
+    {
+      "text": "Same issue here. App crashes when opening gallery \u2014 been weeks with no fix.",
+      "rating": 1,
+      "sim_score": 0.697
+    }
+  ],
+  "severity": "Blocker",
+  "priority_score": 1.2896,
+  "priority": "High",
+  "linked_reviews_count": 2,
+  "reproduction_steps_count": 5,
+  "metadata": {
+    "model": "gpt-4o-2024-08-06",
+    "framework": "BugReproAgent v1.0",
+    "paper_doi": "10.5281/zenodo.XXXXXXX"
+  }
+}

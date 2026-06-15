@@ -1,0 +1,168 @@
+ALGORITHM 1 ANNOTATION GUIDELINES — BugReproAgent Study (Appendix C)
+======================================================================
+Paper: BugReproAgent: An Autonomous Multimodal Agent for
+       User-Feedback-Driven Bug Reproduction and Augmented Reporting
+Venue: Empirical Software Engineering (EMSE) — Springer 2025
+
+These guidelines were provided to both independent annotators before
+beginning the Algorithm 1 gold-set annotation study (N = 100 pairs).
+Inter-rater agreement: Weighted Cohen's κ = 0.76 (substantial).
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: TASK DESCRIPTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+You will be presented with 100 pairs, each consisting of:
+  (A) A formal bug report from the ANDROR2 benchmark
+      — includes: bug title, description, and Steps-to-Reproduce (S2Rs).
+  (B) A single Google Play Store user review for the same application
+      — includes: review text, star rating (1–5), and posting date.
+
+Your task: For each pair, classify the review as one of three labels:
+
+  RELEVANT         — The review describes symptoms, user actions, or failure
+                     conditions directly related to the bug in the formal report.
+                     The review would provide meaningful navigational
+                     disambiguation to an autonomous reproduction agent.
+                     Example: Bug = "Registration fails"; Review = "After
+                     entering my details it says unable to access." ✓
+
+  PARTIALLY RELEVANT — The review mentions the same application feature but
+                       describes a different or adjacent bug (e.g., performance
+                       issue vs. functional failure on the same screen).
+                       The review may provide weak contextual signal but would
+                       not change the agent's target screen.
+                       Example: Bug = "Registration fails"; Review = "The
+                       sign-up page takes 30 seconds to load." ~
+
+  IRRELEVANT       — The review discusses a different feature, a general
+                     complaint, or content unrelated to the formal report.
+                     The review would not assist reproduction.
+                     Example: Bug = "Registration fails"; Review = "Love the
+                     shopping features but checkout is confusing." ✗
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: DECISION RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Rule 1 — Feature Match Required:
+  The review must mention the SAME feature or screen as the bug report.
+  If the feature is different, label IRRELEVANT regardless of sentiment.
+
+Rule 2 — Symptom Overlap for RELEVANT:
+  For RELEVANT, the review must describe the same failure symptom:
+  • Same error message or behavior (e.g., "access denied", "app freezes")
+  • Same user action that triggers the failure
+  • Implicit description of the same failure state
+
+Rule 3 — Severity/Type Distinction for PARTIALLY RELEVANT:
+  If same feature but different failure TYPE:
+  • Performance issue vs. functional crash → PARTIALLY RELEVANT
+  • UI layout bug vs. functional bug on same screen → PARTIALLY RELEVANT
+  • Same bug but in a different app version → PARTIALLY RELEVANT
+
+Rule 4 — Positive Reviews:
+  Reviews with star rating 4–5 and positive sentiment are almost always
+  IRRELEVANT. Label RELEVANT only if the review still explicitly describes
+  the failure (e.g., "4 stars but the registration is broken").
+
+Rule 5 — Ambiguous Cases:
+  When in doubt, apply the following tiebreaker:
+  "Would this review help an autonomous agent navigate to the correct
+   failure state?" If yes → RELEVANT. If partially → PARTIALLY RELEVANT.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: CALIBRATION EXAMPLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+EXAMPLE 1 — RELEVANT
+  Bug:    "Registration fails on button click. Steps: 1. Open app.
+           2. Tap Account. 3. Try to create an account. It fails."
+  Review: "Hard to sign up — after putting in all my details it tells me
+           'unable to access'. Super frustrating. Fix this!"
+  Label:  RELEVANT
+  Rationale: Same feature (registration), same failure symptom (access
+             denial post-submission), clear navigational signal for agent.
+
+EXAMPLE 2 — PARTIALLY RELEVANT
+  Bug:    "Registration fails on button click."
+  Review: "The sign-up page is really slow to load, sometimes 30 seconds.
+           Annoying but eventually works."
+  Label:  PARTIALLY RELEVANT
+  Rationale: Same feature (sign-up/registration) but describes a performance
+             issue rather than a functional access failure. Provides weak
+             feature context but wrong failure type.
+
+EXAMPLE 3 — IRRELEVANT
+  Bug:    "Registration fails on button click."
+  Review: "Great app overall! Love the shopping features but the checkout
+           process is a bit confusing."
+  Label:  IRRELEVANT
+  Rationale: Different feature (checkout vs. registration). No semantic
+             overlap with the registration failure bug.
+
+EXAMPLE 4 — RELEVANT
+  Bug:    "Image upload freezes on progress bar."
+  Review: "Every time I try to upload a picture, the app just freezes on
+           the loading bar and then crashes. Totally useless!"
+  Label:  RELEVANT
+  Rationale: Exact match on feature (image upload) and failure symptom
+             (freeze on progress/loading bar).
+
+EXAMPLE 5 — PARTIALLY RELEVANT
+  Bug:    "Balance not updating after payment."
+  Review: "The payment processing is really slow. Takes 5 minutes to
+           confirm a transaction."
+  Label:  PARTIALLY RELEVANT
+  Rationale: Same domain (payment) but describes latency not incorrect
+             balance display. Adjacent but not the same failure.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4: ANNOTATION PROCEDURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Step 1: Read the formal bug report (title + description + S2Rs) carefully.
+Step 2: Read the user review.
+Step 3: Apply the Decision Rules above.
+Step 4: Assign one label: Relevant / Partially Relevant / Irrelevant.
+Step 5: Record your label in the annotation spreadsheet.
+        Do NOT view the other annotator's labels before completing all 100.
+
+Time estimate: ~6 minutes per 10 pairs (60 minutes total).
+A mandatory rest break is recommended after 50 pairs.
+
+After both annotators complete independent annotation:
+  • Cohen's κ is computed.
+  • Disagreements are resolved in a consensus session moderated by
+    a third party not involved in the study design.
+  • Consensus labels become the gold set used for Algorithm 1 validation.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5: INTER-RATER AGREEMENT PROCEDURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Weighted Cohen's κ is computed using quadratic weights on the
+three-class ordinal scale:
+  Relevant=2, Partially Relevant=1, Irrelevant=0
+
+  Weight matrix:
+    Same label        → weight = 1.0
+    Adjacent labels   → weight = 0.5  (e.g., Relevant vs. Partial)
+    Non-adjacent      → weight = 0.0  (e.g., Relevant vs. Irrelevant)
+
+Interpretation per Landis & Koch (1977):
+  0.00–0.20 Slight | 0.21–0.40 Fair | 0.41–0.60 Moderate
+  0.61–0.80 Substantial | 0.81–1.00 Almost perfect
+
+Minimum acceptable κ for gold set validity: κ ≥ 0.70.
+Achieved in this study: κ = 0.76 (substantial agreement).
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF ANNOTATION GUIDELINES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
