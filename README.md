@@ -2,9 +2,19 @@
 
 **Paper:** BugReproAgent: An Autonomous Multimodal Agent for User-Feedback-Driven  
 Bug Reproduction and Augmented Reporting  
-**Venue:** Empirical Software Engineering (EMSE) — Springer  
-**Zenodo DOI:** 10.5281/zenodo.XXXXXXX  
-**GitHub:** https://github.com/YOUR_USERNAME/BugReproAgent
+
+---
+
+## Project Overview
+
+**BugReproAgent** is an autonomous, multimodal agentic system designed to bridge the "informality gap" in mobile software maintenance. While traditional bug reproduction systems rely on structured, code-level stack traces or explicit, step-by-step developer scripts, BugReproAgent converts unstructured, sentiment-weighted app store user reviews into active reproduction guidance.
+
+### Key Architectural Contributions:
+*   **Dual-Channel Review Ingestion:** Dynamically links unstructured user reviews to formal bug reports using Lexical matching (TF-IDF) and Semantic matching (S-BERT) with an empirically validated threshold ($\tau^* = 0.65$).
+*   **Temporal and Sentiment Filtering:** Automatically filters out non-negative feedback using VADER sentiment analysis, and applies a 180-day temporal filter to prevent "Dory Syndrome" (version mismatches between historical review states and target APK execution environments).
+*   **Visual-Spatial Perception Engine:** Utilizes GPT-4o as a Vision-Language Model backbone supported by a hybrid, robust grounding pipeline—Tesseract OCR for text elements and Grounding DINO/CLIP for iconographic elements.
+*   **Verification Oracle:** Implements a dual-stage Presence/Absence check that verifies the replication path without relying on system crash signals, allowing the detection of "silent" functional failures.
+*   **Augmented Reporting:** Automatically generates high-clarity developer reports complete with verified Steps-to-Reproduce (S2Rs), annotated screenshots of failure points, and sentiment-calibrated priority classifications.
 
 ---
 
@@ -105,7 +115,7 @@ BugReproAgent-Replication/
 
 ### Option 1: Docker (Recommended)
 ```bash
-git clone https://github.com/YOUR_USERNAME/BugReproAgent.git
+git clone https://github.com/massenon/BugReproAgent.git
 cd BugReproAgent
 docker build -t bugreproagent -f docker/Dockerfile .
 docker run -it --env OPENAI_API_KEY=your_key bugreproagent
@@ -113,7 +123,7 @@ docker run -it --env OPENAI_API_KEY=your_key bugreproagent
 
 ### Option 2: Conda Environment
 ```bash
-git clone https://github.com/YOUR_USERNAME/BugReproAgent.git
+git clone https://github.com/massenon/BugReproAgent.git
 cd BugReproAgent
 conda env create -f environment.yml
 conda activate bugreproagent
@@ -193,21 +203,6 @@ export OPENAI_API_KEY=sk-...
 
 # Verify
 python -c "import openai; print('API key valid')"
-```
-
----
-
-## Citation
-
-```bibtex
-@article{massenon2025bugreproagent,
-  title   = {BugReproAgent: An Autonomous Multimodal Agent for
-             User-Feedback-Driven Bug Reproduction and Augmented Reporting},
-  author  = {Massenon, R. and Gambo, I. and Khan, J.A.},
-  journal = {Empirical Software Engineering},
-  year    = {2025},
-  doi     = {10.5281/zenodo.XXXXXXX}
-}
 ```
 
 ---
